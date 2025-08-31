@@ -1,0 +1,53 @@
+namespace = catus_events_test
+
+country_event = {
+	id = catus_events_test.1
+	title = "catus_events_test.title"
+	desc = "catus_events_test.desc"
+	is_triggered_only = yes
+	
+	option = {
+		name = "catus_events_exit"
+		ai_chance = { factor = 100 }
+	}
+
+	option = {
+		name = "catus_events_new.3"
+		# trigger = {
+		# 	not = {
+		# 		has_country_flag = mod_negpowerreduction
+		# 	}
+		# }
+		every_country = {
+			hidden_effect = {
+				add_country_modifier = {
+					name = catus_negpowerreduction
+					duration = -1
+				}
+			}
+		}
+
+		# set_country_flag = mod_negpowerreduction
+		# country_event = {
+		# 	id = catus_events_colonisation.91
+		# }
+	}
+	
+	option = {
+		name = ""
+		change_estate_land_share = {
+			estate = all
+			share = -100
+		}
+	}
+	
+	option = {
+		name = ""
+		add_estate_influence_modifier = {
+			estate = all
+			influence = -100
+			duration = -1
+		}
+	}
+
+}
